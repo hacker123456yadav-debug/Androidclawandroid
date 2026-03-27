@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "com.androidclaw.androidclaw"  // FIXED
-    compileSdk = 36
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.androidclaw.androidclaw"
         minSdk = 24
-        targetSdk = 36
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
 
@@ -28,18 +28,15 @@ android {
         }
     }
     kotlin {
-        jvmToolchain(17)
+        jvmToolchain(21)
     }
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
     }
     buildFeatures {
         compose = true
     }
-//    compilerOptions {
-//        jvmTarget.set(JvmTarget.JVM_17)
-//    }
 }
 
 dependencies {
